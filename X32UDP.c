@@ -37,14 +37,23 @@ int					Xip_len = sizeof(Xip);		// length of addresses
 struct sockaddr_in	Xip;
 socklen_t			Xip_len = sizeof(Xip);		// length of addresses
 #endif
+
 //
 struct sockaddr*	Xip_addr = (struct sockaddr *)&Xip;
 int 				Xfd;					// X32 socket
 fd_set 				ufd;					// associted file descriptor
 //
 int					r_len, p_status;		// length and status for receiving
+
+
 //
 //
+#if 1 // use library version of X32Connect
+extern int X32Connect(int Xconnected, char* Xip_str, char* Xport_str, int btime);
+extern int X32Send(char * buffer, int length);
+extern int X32Recv(char* buffer, int timeout);
+
+#else
 int X32Connect(char *Xip_str, char *Xport_str) {
 //
 // Initialize communication with X32 server at IP ip and PORT port//
@@ -101,7 +110,9 @@ struct timeval		timeout;
 // Not connected on timeout after 500ms
 	return 0;
 }
+#endif // using library version of X32Connect
 
+#if 0
 int X32Send(char *buffer, int lentgh) {
 //
 // Sends data to X32 server at IP and PORT previously set
@@ -147,8 +158,10 @@ int X32Recv(char *buffer, int time_out) {
 	}
 	return 0; // No error, timeout
 }
+#endif // X32Send, X32Recv are in X32Lib.a
 
-
+ // DAB
+ #ifdef STANDALONE_BUILD // Building standalone X32UPD.exe for testing libX32.a 
 //
 // Test purpose only - comment when linking the package to an application
 //
@@ -161,11 +174,13 @@ int main() {
 	int		s_len = 0;
 	int		ten_mills = 10000;
 	int		status;
+	int		Xconnected;
 
-	status = X32Connect("192.168.1.65", "10023");
-	printf ("Connection status: %d\n", status);
+// OLD	status = X32Connect(=, "10.0.0.54", "10023");
+	Xconnected = X32Connect(0, "127.0.0.1", "10023", 50000);
+	printf ("Connection status: %d\n", Xconnected);
 
-	if (status) {
+	if (Xconnected) {
 		s_len = X32Send(s_buf, 8);
 		printf ("Send status: %d\n", s_len);
 		if (s_len) {
@@ -181,4 +196,6 @@ int main() {
 		}
 	}
 	return 0;
-}
+}  // end of main()
+#endif // #ifndef STANDALONE_BUILD
+// DAB

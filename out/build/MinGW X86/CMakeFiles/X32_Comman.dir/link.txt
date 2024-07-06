@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\X32_Comman.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\X32_Comman.dir/objects.a @CMakeFiles\X32_Comman.dir\objects1.rsp
+C:\msys64\ucrt64\bin\gcc.exe -g -mwindows -Wl,--whole-archive CMakeFiles\X32_Comman.dir/objects.a -Wl,--no-whole-archive -o X32_Comman.exe -Wl,--out-implib,libX32_Comman.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\X32_Comman.dir\linkLibs.rsp

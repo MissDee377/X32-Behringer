@@ -1,0 +1,1 @@
+  -L"C:/Users/D.Anne/Documents/GitHub/X32-Behringer/ws2_32"  -L"C:/Users/D.Anne/Documents/GitHub/X32-Behringer/wsock32"  -L"C:/Users/D.Anne/Documents/GitHub/X32-Behringer/netapi32"  -L"C:/Users/D.Anne/Documents/GitHub/X32-Behringer/libX32Lib"  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

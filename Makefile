@@ -22,7 +22,7 @@ BUILD=build
 
 SRCS := $(shell find . -name '*.c')
 OBJS := $(addsuffix .o,$(basename $(SRCS)))
-LIBS := m X32 
+LIBS := m ws2_32
 DIRS := X32lib
 
 CFLAGS=-O0 -g3 -Wall $(addprefix -I,$(DIRS))

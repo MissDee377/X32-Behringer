@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libX32Lib.a CMakeFiles/X32Lib.dir/X32UDP.c.obj
+C:\msys64\ucrt64\bin\ranlib.exe libX32Lib.a

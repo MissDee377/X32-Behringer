@@ -1,0 +1,340 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						29
+					]
+				},
+				{
+					"build" : "X32lib",
+					"jsonFile" : "directory-X32lib-Debug-f8290885f440c9402498.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5.0"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "X32lib",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "X32-Behringer",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "Continuous::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-Continuous-Debug-1662a0b1273d9e50a86c.json",
+					"name" : "Continuous",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ContinuousBuild::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ContinuousBuild-Debug-619c05f9cc05f402cbfa.json",
+					"name" : "ContinuousBuild",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ContinuousConfigure::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ContinuousConfigure-Debug-abf4b8cc8a05b58741f8.json",
+					"name" : "ContinuousConfigure",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ContinuousCoverage::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ContinuousCoverage-Debug-4e0f71819d29e12b1a01.json",
+					"name" : "ContinuousCoverage",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ContinuousMemCheck::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ContinuousMemCheck-Debug-dbd6cefc0b6d9550ce71.json",
+					"name" : "ContinuousMemCheck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ContinuousStart::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ContinuousStart-Debug-17f69767b4d7190c978f.json",
+					"name" : "ContinuousStart",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ContinuousSubmit::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ContinuousSubmit-Debug-68db0c69851598375ea6.json",
+					"name" : "ContinuousSubmit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ContinuousTest::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ContinuousTest-Debug-5e5c6c44b936c921e151.json",
+					"name" : "ContinuousTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ContinuousUpdate::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ContinuousUpdate-Debug-182122f8d07a365d6eab.json",
+					"name" : "ContinuousUpdate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "Experimental::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-Experimental-Debug-e839c6c47bae4bf19e70.json",
+					"name" : "Experimental",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ExperimentalBuild::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ExperimentalBuild-Debug-6cc8f86d043f9b7b2dbe.json",
+					"name" : "ExperimentalBuild",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ExperimentalConfigure::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ExperimentalConfigure-Debug-cb8773fb69aba998366c.json",
+					"name" : "ExperimentalConfigure",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ExperimentalCoverage::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ExperimentalCoverage-Debug-01198c901e6b0c40e76d.json",
+					"name" : "ExperimentalCoverage",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ExperimentalMemCheck::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ExperimentalMemCheck-Debug-0b995393dd1817c0031a.json",
+					"name" : "ExperimentalMemCheck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ExperimentalStart::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ExperimentalStart-Debug-907a6d742231b4088c9f.json",
+					"name" : "ExperimentalStart",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ExperimentalSubmit::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ExperimentalSubmit-Debug-c36b3c9e7c2faf1ac1f0.json",
+					"name" : "ExperimentalSubmit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ExperimentalTest::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ExperimentalTest-Debug-c832beaa10350b9663f6.json",
+					"name" : "ExperimentalTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ExperimentalUpdate::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-ExperimentalUpdate-Debug-1e22d5c6ece249bcb32a.json",
+					"name" : "ExperimentalUpdate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "Nightly::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-Nightly-Debug-e9137ebfdb9018b0871c.json",
+					"name" : "Nightly",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlyBuild::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlyBuild-Debug-e816198c55f7322a0e24.json",
+					"name" : "NightlyBuild",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlyConfigure::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlyConfigure-Debug-bcfc1752097ce41ee757.json",
+					"name" : "NightlyConfigure",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlyCoverage::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlyCoverage-Debug-4833b61608d703856da1.json",
+					"name" : "NightlyCoverage",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlyMemCheck::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlyMemCheck-Debug-9f0c368eafe7a02d9827.json",
+					"name" : "NightlyMemCheck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlyMemoryCheck::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlyMemoryCheck-Debug-66adb156c3066ffaa5c2.json",
+					"name" : "NightlyMemoryCheck",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlyStart::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlyStart-Debug-0406e672b03c485cd70a.json",
+					"name" : "NightlyStart",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlySubmit::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlySubmit-Debug-57046f42a37692fb671e.json",
+					"name" : "NightlySubmit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlyTest::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlyTest-Debug-a8d2c5b253ecc5b1300d.json",
+					"name" : "NightlyTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "NightlyUpdate::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-NightlyUpdate-Debug-22587d95f113e4b5cd9b.json",
+					"name" : "NightlyUpdate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "X32Lib::@05337cdba78e563c9dbf",
+					"jsonFile" : "target-X32Lib-Debug-bdb0f34206d2a7608c86.json",
+					"name" : "X32Lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "X32UDP::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-X32UDP-Debug-e05c9103eb7461be1783.json",
+					"name" : "X32UDP",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/D.Anne/Documents/GitHub/X32-Behringer/out/build/MinGW X86",
+		"source" : "C:/Users/D.Anne/Documents/GitHub/X32-Behringer"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
