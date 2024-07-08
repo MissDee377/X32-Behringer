@@ -23,6 +23,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <sys/time.h>
+#include <unistd.h>
 
 #define BSIZE	512		// MAX receive buffer size
 //
@@ -37,24 +38,15 @@ int					Xip_len = sizeof(Xip);		// length of addresses
 struct sockaddr_in	Xip;
 socklen_t			Xip_len = sizeof(Xip);		// length of addresses
 #endif
-
 //
 struct sockaddr*	Xip_addr = (struct sockaddr *)&Xip;
 int 				Xfd;					// X32 socket
 fd_set 				ufd;					// associted file descriptor
 //
 int					r_len, p_status;		// length and status for receiving
-
-
 //
 //
-#if 1 // use library version of X32Connect
-extern int X32Connect(int Xconnected, char* Xip_str, char* Xport_str, int btime);
-extern int X32Send(char * buffer, int length);
-extern int X32Recv(char* buffer, int timeout);
-
-#else
-int X32Connect(char *Xip_str, char *Xport_str) {
+int X32Connect(int Connected, char *Xip_str, char *Xport_str, long btime) {
 //
 // Initialize communication with X32 server at IP ip and PORT port//
 // Load the X32 address we connect to; we're a client to X32, keep it simple.
@@ -74,16 +66,20 @@ char	r_buf[128];			// receive buffer for /info command test
 char	Info[8] = "/info";	// testing connection with /info request
 struct timeval		timeout;
 
+if (Connected){
+	close (Xfd);
+	return 0; // no LONGER connected !
+}
 #ifdef __WIN32__
 //Initialize winsock
 	if (WSAStartup (MAKEWORD( 2, 2), &wsa) != 0) {
-		return -4; // Error on Windows sockets init
+		return 0; // Error on Windows sockets init
 	}
 #endif
 //
 // Create UDP socket
 	if ((Xfd = socket (PF_INET, SOCK_DGRAM, IPPROTO_UDP)) < 0) {
-		return -2; // An error occurred on socket creation
+		return 0; // An error occurred on socket creation
 	}
 // Server sockaddr_in structure
 	memset (&Xip, 0, sizeof(Xip));				// Clear structure
@@ -92,27 +88,25 @@ struct timeval		timeout;
 	Xip.sin_port = htons(atoi(Xport_str));		// server port
 	timeout.tv_sec = 0; 					// Set timeout for non
 	timeout.tv_usec = 500000;				// blocking recvfrom(): 500ms
-// Validate connection by sending a /info command
-	if (sendto (Xfd, Info, 8, 0, Xip_addr, Xip_len) < 0) {	// X32 sent something?
-		return (-3);
+
+	// Validate connection by sending a /info command
+	if (sendto (Xfd, Info, 8, 0, Xip_addr, Xip_len) < 0) {
+		close (Xfd);
+		return (0);
 	}
-//register for receiving X32 console updates
 	FD_ZERO (&ufd);
 	FD_SET (Xfd, &ufd);
 	if ((p_status = select(Xfd+1, &ufd, NULL, NULL, &timeout)) > 0) {
 		r_len = recvfrom(Xfd, r_buf, 128, 0, 0, 0);	// Get answer and
 		if ((strncmp(r_buf, Info, 5)) == 0) {		// test data (5 bytes)
-			return 1;	// Connected
+			return 1;	// Connected and data is flowing
 		}
-	} else if (p_status < 0) {
-		return -1; // Error on reading (not connected)
 	}
-// Not connected on timeout after 500ms
+	// Not connected 
+	close (Xfd);
 	return 0;
 }
-#endif // using library version of X32Connect
 
-#if 0
 int X32Send(char *buffer, int lentgh) {
 //
 // Sends data to X32 server at IP and PORT previously set
@@ -158,10 +152,8 @@ int X32Recv(char *buffer, int time_out) {
 	}
 	return 0; // No error, timeout
 }
-#endif // X32Send, X32Recv are in X32Lib.a
 
- // DAB
- #ifdef STANDALONE_BUILD // Building standalone X32UPD.exe for testing libX32.a 
+
 //
 // Test purpose only - comment when linking the package to an application
 //
@@ -174,13 +166,13 @@ int main() {
 	int		s_len = 0;
 	int		ten_mills = 10000;
 	int		status;
-	int		Xconnected;
 
-// OLD	status = X32Connect(=, "10.0.0.54", "10023");
-	Xconnected = X32Connect(0, "127.0.0.1", "10023", 50000);
-	printf ("Connection status: %d\n", Xconnected);
+	// X32Connect sends an "/info" command to test the socket
+	status = X32Connect(0, "10.0.0.54", "10023", 20000);
+	printf ("Connection status: %d\n", status);
 
-	if (Xconnected) {
+	if (status) {
+		// Send a /status command to further verify talking to an X32
 		s_len = X32Send(s_buf, 8);
 		printf ("Send status: %d\n", s_len);
 		if (s_len) {
@@ -196,6 +188,4 @@ int main() {
 		}
 	}
 	return 0;
-}  // end of main()
-#endif // #ifndef STANDALONE_BUILD
-// DAB
+}
