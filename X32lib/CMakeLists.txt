@@ -7,11 +7,11 @@ file(GLOB_RECURSE SRCS "*.c")
 
 # setup typical make values
 
-#add_library(X32Lib STATIC ${SRCS})
+link_libraries( m ws2_32 wsock32 netapi32)  # order is important!
 
-add_library(X32Lib STATIC X32Connect.c X32logf.c Xcparse.c Xdump.c Xscene2x.c Xsprint.c)
+add_library(X32Lib SHARED ${SRCS})
 target_compile_definitions(X32Lib PRIVATE BUILD_X32LIB INTERFACE USING_X32LIB)
 
 include(CTest)
-enable_testing()
 
+enable_testing()
