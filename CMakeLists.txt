@@ -7,8 +7,11 @@ file(GLOB_RECURSE SRCS "*.c")
 
 include(TestBigEndian)
 
-# this should build libX32Lib.a
+# this should build libX32Lib.dll.a
 add_subdirectory(X32Lib)
+
+# uncomment for verbose make output
+# set( CMAKE_VERBOSE_MAKEFILE on )
 
 # setup typical make values
 # include_directories(./X32Lib)
@@ -18,9 +21,6 @@ link_libraries(m X32Lib ws2_32 wsock32 netapi32) # order is important!
 add_compile_definitions(STANDALONE_BUILD)
 
 add_executable(X32UDP WIN32 X32UDP.c)
-# target_link_directories(X32UDP PUBLIC X32Lib)
-# add_executable(X32_Command WIN32 X32_Command.c)
-
 
 include(CTest)
 enable_testing()
