@@ -21,13 +21,16 @@ char tail[16];
 unsigned int d[4];
 
     i = strlen(s);
-    if (i < 7 || i > 15) return 0;
+    if (i < 7 || i > 15) {
+        printf("error: i %u s[0] %u\n", i, s[0]);
+        return -1;
+    }    
     tail[0] = 0;
     int c = sscanf(s, "%3u.%3u.%3u.%3u%s", &d[0], &d[1], &d[2], &d[3], tail);
-    if (c != 4 || tail[0]) return 0;
+    if (c != 4 || tail[0]) return -2;
     for (i = 0; i < 4; i++)
         if (d[i] > 255)
-            return 0;
-    return 1;
+            return -3;
+    return 1; // Success = 1
 }
 

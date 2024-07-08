@@ -11,9 +11,13 @@
 // External calls used
 extern int Xsprint(char *bd, int index, char format, void *bs);
 
-extern FILE* Xin;
+FILE* Xin;
 //
-// Used in this file:
+// Used in this file:  must be set before callin any of the other routines
+void X32Infile(FILE *f) {
+	Xin = f;
+}
+
 
 int XOff_On(char *buf, int k, char* Crit_0) {
 	int ival;

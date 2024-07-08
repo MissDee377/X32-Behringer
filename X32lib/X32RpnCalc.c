@@ -28,6 +28,8 @@
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
+// #include <winuser.h>
+
 #define MAXSTACK	128		// Max depth of RPN calculator stack
 #define MAXPARAM	32		// Max number of command parameters
 //#define printdata	1
@@ -53,7 +55,8 @@ int 		depth;						// RPN stack index
 // Int Calculator code
 //
 void die(const char *msg) {
-#ifdef _WIN32
+// DAB PROBLEM AREA #ifdef _WIN32
+#if 0
 	MessageBox(NULL, msg, "stack error", MB_OK);
 #else
 	printf("error: stack %s\n", msg);
