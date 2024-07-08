@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CONFIG>
+  <OutputDirectory Value="libX32.pas"/>
+  <CHeaderFiles Count="1">
+    <File1>
+      <Merge Value="False"/>
+      <Filename Value="libX32.h"/>
+    </File1>
+  </CHeaderFiles>
+  <PreH2PasTools Count="1">
+    <Tool1 Value="object PreH2PasasetofcommontoolstorunbeforeH2Pas: TPreH2PasTools&#xD;&#xA;end&#xD;&#xA;"/>
+  </PreH2PasTools>
+  <PostH2PasTools Count="1">
+    <Tool1 Value="object PostH2PasasetofcommontoolstorunafterH2Pas: TPostH2PasTools&#xD;&#xA;end&#xD;&#xA;"/>
+  </PostH2PasTools>
+</CONFIG>
