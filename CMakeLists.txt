@@ -7,7 +7,7 @@ file(GLOB_RECURSE SRCS "*.c")
 
 include(TestBigEndian)
 
-# this should build libX32Lib.dll.a
+# this should build libX32Lib.dll
 add_subdirectory(X32Lib)
 
 # uncomment for verbose make output

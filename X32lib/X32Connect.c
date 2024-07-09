@@ -54,6 +54,9 @@ int					Xip_len;	// length of addresses
 #else
 extern socklen_t	Xip_len;	// length of addresses
 #endif
+
+
+//  X32Connect()
 //
 int X32Connect(int Xconnected, char* Xip_str, char* Xport_Str, int btime) {
 	char			buf[BSIZE];
@@ -75,13 +78,13 @@ int X32Connect(int Xconnected, char* Xip_str, char* Xport_Str, int btime) {
 #ifdef __WIN32__
 	//Initialize winsock
 	if (WSAStartup(MAKEWORD(2,2),&wsa) != 0) {
-		perror("WSA Startup Error");
+		// perror("WSA Startup Error");
 		return -3; // debug
 	}
 #endif
 	// Create the UDP socket
 	if ((Xfd = socket(PF_INET, SOCK_DGRAM, IPPROTO_UDP)) < 0) {
-		perror("X32 socket creation error");
+		// perror("X32 socket creation error");
 		return -4; // Make sure we don't considered being connected DEBUG
 	} 
 	// Construct the server sockaddr_in structure
@@ -100,23 +103,23 @@ int X32Connect(int Xconnected, char* Xip_str, char* Xport_Str, int btime) {
 		return -8;
 	}
 	if (X32Send(buf, len) < 0) {
-		perror ("Error while sending data");
+		// perror ("Error while sending data");
 		close (Xfd);
 		Xfd = -1;
 		return -5;  // not connected
 	}
 
 	p_status = X32Recv( buf, btime);
-	if (p_status == 0) {
+	if (p_status <= 0) {
 		// time out... Not connected or Not an X32
-		perror("X32 reception timeout");
+		// perror("X32 reception timeout");
 		close (Xfd);
 		Xfd = -1;
 		return -7; // Make sure we don't considered being connected DEBUG
 	}
 
 	if (strncmp(buf, "/info", 5) != 0) {
-		perror ("Unexpected answer from X32");
+		// perror ("Unexpected answer from X32");
 		close (Xfd);
 		Xfd = -1;
 		return 0;
@@ -126,10 +129,8 @@ int X32Connect(int Xconnected, char* Xip_str, char* Xport_Str, int btime) {
 	return 1; // We are connected !
 }
 
-// DAB added X32Send(), and X32Recv() to this module
-// Formerly defined in the standalone X32UDP module
-int X32Send(char *buffer, int lentgh) {
-
+// X32Send()
+//
 // Sends data to X32 server at IP and PORT previously set
 // with X32Connect()
 //
@@ -141,11 +142,12 @@ int X32Send(char *buffer, int lentgh) {
 // >= 0 : Actual length of data sent, no error
 //
 // Just send data
+int X32Send(char *buffer, int lentgh) {
+
 	return (sendto (Xfd, buffer, lentgh, 0, Xip_addr, Xip_len));
 }
 
-
-int X32Recv(char *buffer, int time_out) {
+// X32Recv()
 //
 // Receives data from X32 server
 //
@@ -160,6 +162,7 @@ int X32Recv(char *buffer, int time_out) {
 //  0 : No error, timeout reached or no data
 // >0 : data length in the buffer
 //
+int X32Recv(char *buffer, int time_out) {
 	struct timeval		timeout;
 
 	timeout.tv_sec = 0;

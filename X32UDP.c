@@ -24,7 +24,7 @@
 #include <string.h>
 #include <sys/time.h>
 #include <unistd.h>
-#include <libX32.h>
+#include "X32Lib/libX32.h"
 
 #define BSIZE	512		// MAX receive buffer size
 //
