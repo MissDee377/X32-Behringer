@@ -68,10 +68,24 @@ include X32lib/CMakeFiles/X32Lib.dir/progress.make
 # Include the compile flags for this target's objects.
 include X32lib/CMakeFiles/X32Lib.dir/flags.make
 
+X32lib/CMakeFiles/X32Lib.dir/Testparams.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
+X32lib/CMakeFiles/X32Lib.dir/Testparams.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/Testparams.c
+X32lib/CMakeFiles/X32Lib.dir/Testparams.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building C object X32lib/CMakeFiles/X32Lib.dir/Testparams.c.obj"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/Testparams.c.obj -MF CMakeFiles\X32Lib.dir\Testparams.c.obj.d -o CMakeFiles\X32Lib.dir\Testparams.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\Testparams.c
+
+X32lib/CMakeFiles/X32Lib.dir/Testparams.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/X32Lib.dir/Testparams.c.i"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\Testparams.c > CMakeFiles\X32Lib.dir\Testparams.c.i
+
+X32lib/CMakeFiles/X32Lib.dir/Testparams.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/X32Lib.dir/Testparams.c.s"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\Testparams.c -o CMakeFiles\X32Lib.dir\Testparams.c.s
+
 X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
 X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/X32Connect.c
 X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building C object X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building C object X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj -MF CMakeFiles\X32Lib.dir\X32Connect.c.obj.d -o CMakeFiles\X32Lib.dir\X32Connect.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\X32Connect.c
 
 X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.i: cmake_force
@@ -82,10 +96,24 @@ X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/X32Lib.dir/X32Connect.c.s"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\X32Connect.c -o CMakeFiles\X32Lib.dir\X32Connect.c.s
 
+X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
+X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/X32RpnCalc.c
+X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building C object X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.obj"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.obj -MF CMakeFiles\X32Lib.dir\X32RpnCalc.c.obj.d -o CMakeFiles\X32Lib.dir\X32RpnCalc.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\X32RpnCalc.c
+
+X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/X32Lib.dir/X32RpnCalc.c.i"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\X32RpnCalc.c > CMakeFiles\X32Lib.dir\X32RpnCalc.c.i
+
+X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/X32Lib.dir/X32RpnCalc.c.s"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\X32RpnCalc.c -o CMakeFiles\X32Lib.dir\X32RpnCalc.c.s
+
 X32lib/CMakeFiles/X32Lib.dir/X32logf.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
 X32lib/CMakeFiles/X32Lib.dir/X32logf.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/X32logf.c
 X32lib/CMakeFiles/X32Lib.dir/X32logf.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building C object X32lib/CMakeFiles/X32Lib.dir/X32logf.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building C object X32lib/CMakeFiles/X32Lib.dir/X32logf.c.obj"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/X32logf.c.obj -MF CMakeFiles\X32Lib.dir\X32logf.c.obj.d -o CMakeFiles\X32Lib.dir\X32logf.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\X32logf.c
 
 X32lib/CMakeFiles/X32Lib.dir/X32logf.c.i: cmake_force
@@ -99,7 +127,7 @@ X32lib/CMakeFiles/X32Lib.dir/X32logf.c.s: cmake_force
 X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
 X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/Xcparse.c
 X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building C object X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building C object X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.obj"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.obj -MF CMakeFiles\X32Lib.dir\Xcparse.c.obj.d -o CMakeFiles\X32Lib.dir\Xcparse.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\Xcparse.c
 
 X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.i: cmake_force
@@ -113,7 +141,7 @@ X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.s: cmake_force
 X32lib/CMakeFiles/X32Lib.dir/Xdump.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
 X32lib/CMakeFiles/X32Lib.dir/Xdump.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/Xdump.c
 X32lib/CMakeFiles/X32Lib.dir/Xdump.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building C object X32lib/CMakeFiles/X32Lib.dir/Xdump.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building C object X32lib/CMakeFiles/X32Lib.dir/Xdump.c.obj"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/Xdump.c.obj -MF CMakeFiles\X32Lib.dir\Xdump.c.obj.d -o CMakeFiles\X32Lib.dir\Xdump.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\Xdump.c
 
 X32lib/CMakeFiles/X32Lib.dir/Xdump.c.i: cmake_force
@@ -127,7 +155,7 @@ X32lib/CMakeFiles/X32Lib.dir/Xdump.c.s: cmake_force
 X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
 X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/Xscene2X.c
 X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building C object X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building C object X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.obj"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.obj -MF CMakeFiles\X32Lib.dir\Xscene2X.c.obj.d -o CMakeFiles\X32Lib.dir\Xscene2X.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\Xscene2X.c
 
 X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.i: cmake_force
@@ -141,7 +169,7 @@ X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.s: cmake_force
 X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
 X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/Xsprint.c
 X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building C object X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Building C object X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.obj"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.obj -MF CMakeFiles\X32Lib.dir\Xsprint.c.obj.d -o CMakeFiles\X32Lib.dir\Xsprint.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\Xsprint.c
 
 X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.i: cmake_force
@@ -152,32 +180,53 @@ X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/X32Lib.dir/Xsprint.c.s"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\Xsprint.c -o CMakeFiles\X32Lib.dir\Xsprint.c.s
 
+X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.obj: X32lib/CMakeFiles/X32Lib.dir/flags.make
+X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.obj: C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib/validateIP4Dotted.c
+X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.obj: X32lib/CMakeFiles/X32Lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Building C object X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.obj"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.obj -MF CMakeFiles\X32Lib.dir\validateIP4Dotted.c.obj.d -o CMakeFiles\X32Lib.dir\validateIP4Dotted.c.obj -c C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\validateIP4Dotted.c
+
+X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/X32Lib.dir/validateIP4Dotted.c.i"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\validateIP4Dotted.c > CMakeFiles\X32Lib.dir\validateIP4Dotted.c.i
+
+X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/X32Lib.dir/validateIP4Dotted.c.s"
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\validateIP4Dotted.c -o CMakeFiles\X32Lib.dir\validateIP4Dotted.c.s
+
 # Object files for target X32Lib
 X32Lib_OBJECTS = \
+"CMakeFiles/X32Lib.dir/Testparams.c.obj" \
 "CMakeFiles/X32Lib.dir/X32Connect.c.obj" \
+"CMakeFiles/X32Lib.dir/X32RpnCalc.c.obj" \
 "CMakeFiles/X32Lib.dir/X32logf.c.obj" \
 "CMakeFiles/X32Lib.dir/Xcparse.c.obj" \
 "CMakeFiles/X32Lib.dir/Xdump.c.obj" \
 "CMakeFiles/X32Lib.dir/Xscene2X.c.obj" \
-"CMakeFiles/X32Lib.dir/Xsprint.c.obj"
+"CMakeFiles/X32Lib.dir/Xsprint.c.obj" \
+"CMakeFiles/X32Lib.dir/validateIP4Dotted.c.obj"
 
 # External object files for target X32Lib
 X32Lib_EXTERNAL_OBJECTS =
 
-X32lib/libX32Lib.a: X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj
-X32lib/libX32Lib.a: X32lib/CMakeFiles/X32Lib.dir/X32logf.c.obj
-X32lib/libX32Lib.a: X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.obj
-X32lib/libX32Lib.a: X32lib/CMakeFiles/X32Lib.dir/Xdump.c.obj
-X32lib/libX32Lib.a: X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.obj
-X32lib/libX32Lib.a: X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.obj
-X32lib/libX32Lib.a: X32lib/CMakeFiles/X32Lib.dir/build.make
-X32lib/libX32Lib.a: X32lib/CMakeFiles/X32Lib.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Linking C static library libX32Lib.a"
-	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && $(CMAKE_COMMAND) -P CMakeFiles\X32Lib.dir\cmake_clean_target.cmake
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/Testparams.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/X32logf.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/Xcparse.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/Xdump.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/Xscene2X.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.obj
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/build.make
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/linkLibs.rsp
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/objects1.rsp
+X32lib/libX32Lib.dll: X32lib/CMakeFiles/X32Lib.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=$(CMAKE_PROGRESS_10) "Linking C shared library libX32Lib.dll"
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1\X32lib && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\X32Lib.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
-X32lib/CMakeFiles/X32Lib.dir/build: X32lib/libX32Lib.a
+X32lib/CMakeFiles/X32Lib.dir/build: X32lib/libX32Lib.dll
 .PHONY : X32lib/CMakeFiles/X32Lib.dir/build
 
 X32lib/CMakeFiles/X32Lib.dir/clean:

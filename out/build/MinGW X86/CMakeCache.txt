@@ -286,6 +286,9 @@ X32Lib_BINARY_DIR:STATIC=C:/Users/D.Anne/Documents/GitHub/X32-Behringer/out/buil
 //Value Computed by CMake
 X32Lib_IS_TOP_LEVEL:STATIC=OFF
 
+//Dependencies for the target
+X32Lib_LIB_DEPENDS:STATIC=general;m;general;ws2_32;general;wsock32;general;netapi32;
+
 //Value Computed by CMake
 X32Lib_SOURCE_DIR:STATIC=C:/Users/D.Anne/Documents/GitHub/X32-Behringer/X32lib
 

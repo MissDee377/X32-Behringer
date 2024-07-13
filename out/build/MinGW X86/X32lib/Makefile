@@ -531,6 +531,30 @@ ContinuousSubmit/fast:
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\ContinuousSubmit.dir\build.make X32lib/CMakeFiles/ContinuousSubmit.dir/build
 .PHONY : ContinuousSubmit/fast
 
+Testparams.obj: Testparams.c.obj
+.PHONY : Testparams.obj
+
+# target to build an object file
+Testparams.c.obj:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/Testparams.c.obj
+.PHONY : Testparams.c.obj
+
+Testparams.i: Testparams.c.i
+.PHONY : Testparams.i
+
+# target to preprocess a source file
+Testparams.c.i:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/Testparams.c.i
+.PHONY : Testparams.c.i
+
+Testparams.s: Testparams.c.s
+.PHONY : Testparams.s
+
+# target to generate assembly for a file
+Testparams.c.s:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/Testparams.c.s
+.PHONY : Testparams.c.s
+
 X32Connect.obj: X32Connect.c.obj
 .PHONY : X32Connect.obj
 
@@ -554,6 +578,30 @@ X32Connect.s: X32Connect.c.s
 X32Connect.c.s:
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.s
 .PHONY : X32Connect.c.s
+
+X32RpnCalc.obj: X32RpnCalc.c.obj
+.PHONY : X32RpnCalc.obj
+
+# target to build an object file
+X32RpnCalc.c.obj:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.obj
+.PHONY : X32RpnCalc.c.obj
+
+X32RpnCalc.i: X32RpnCalc.c.i
+.PHONY : X32RpnCalc.i
+
+# target to preprocess a source file
+X32RpnCalc.c.i:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.i
+.PHONY : X32RpnCalc.c.i
+
+X32RpnCalc.s: X32RpnCalc.c.s
+.PHONY : X32RpnCalc.s
+
+# target to generate assembly for a file
+X32RpnCalc.c.s:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/X32RpnCalc.c.s
+.PHONY : X32RpnCalc.c.s
 
 X32logf.obj: X32logf.c.obj
 .PHONY : X32logf.obj
@@ -675,6 +723,30 @@ Xsprint.c.s:
 	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/Xsprint.c.s
 .PHONY : Xsprint.c.s
 
+validateIP4Dotted.obj: validateIP4Dotted.c.obj
+.PHONY : validateIP4Dotted.obj
+
+# target to build an object file
+validateIP4Dotted.c.obj:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.obj
+.PHONY : validateIP4Dotted.c.obj
+
+validateIP4Dotted.i: validateIP4Dotted.c.i
+.PHONY : validateIP4Dotted.i
+
+# target to preprocess a source file
+validateIP4Dotted.c.i:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.i
+.PHONY : validateIP4Dotted.c.i
+
+validateIP4Dotted.s: validateIP4Dotted.c.s
+.PHONY : validateIP4Dotted.s
+
+# target to generate assembly for a file
+validateIP4Dotted.c.s:
+	cd /d C:\Users\D1A63~1.ANN\DOCUME~1\GitHub\X32-BE~1\out\build\MINGWX~1 && $(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/validateIP4Dotted.c.s
+.PHONY : validateIP4Dotted.c.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -713,9 +785,15 @@ help:
 	@echo ... NightlyTest
 	@echo ... NightlyUpdate
 	@echo ... X32Lib
+	@echo ... Testparams.obj
+	@echo ... Testparams.i
+	@echo ... Testparams.s
 	@echo ... X32Connect.obj
 	@echo ... X32Connect.i
 	@echo ... X32Connect.s
+	@echo ... X32RpnCalc.obj
+	@echo ... X32RpnCalc.i
+	@echo ... X32RpnCalc.s
 	@echo ... X32logf.obj
 	@echo ... X32logf.i
 	@echo ... X32logf.s
@@ -731,6 +809,9 @@ help:
 	@echo ... Xsprint.obj
 	@echo ... Xsprint.i
 	@echo ... Xsprint.s
+	@echo ... validateIP4Dotted.obj
+	@echo ... validateIP4Dotted.i
+	@echo ... validateIP4Dotted.s
 .PHONY : help
 
 

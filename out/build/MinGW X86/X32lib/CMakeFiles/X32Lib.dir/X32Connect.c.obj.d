@@ -225,4 +225,5 @@ X32lib/CMakeFiles/X32Lib.dir/X32Connect.c.obj: \
  C:/msys64/ucrt64/include/process.h \
  C:/msys64/ucrt64/include/corecrt_startup.h \
  C:/msys64/ucrt64/include/sys/types.h C:/msys64/ucrt64/include/getopt.h \
- C:/msys64/ucrt64/include/pthread_unistd.h
+ C:/msys64/ucrt64/include/pthread_unistd.h \
+ C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32lib\libX32.h

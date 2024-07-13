@@ -1,2 +1,3 @@
-C:\msys64\ucrt64\bin\ar.exe qc libX32Lib.a CMakeFiles/X32Lib.dir/X32Connect.c.obj CMakeFiles/X32Lib.dir/X32logf.c.obj CMakeFiles/X32Lib.dir/Xcparse.c.obj CMakeFiles/X32Lib.dir/Xdump.c.obj CMakeFiles/X32Lib.dir/Xscene2X.c.obj CMakeFiles/X32Lib.dir/Xsprint.c.obj
-C:\msys64\ucrt64\bin\ranlib.exe libX32Lib.a
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\X32Lib.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\X32Lib.dir/objects.a @CMakeFiles\X32Lib.dir\objects1.rsp
+C:\msys64\ucrt64\bin\gcc.exe -g -shared -o libX32Lib.dll -Wl,--out-implib,libX32Lib.dll.a -Wl,--major-image-version,0,--minor-image-version,0 -Wl,--whole-archive CMakeFiles\X32Lib.dir/objects.a -Wl,--no-whole-archive @CMakeFiles\X32Lib.dir\linkLibs.rsp

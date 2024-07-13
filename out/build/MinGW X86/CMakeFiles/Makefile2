@@ -125,12 +125,12 @@ X32lib/clean: X32lib/CMakeFiles/ContinuousSubmit.dir/clean
 CMakeFiles/X32UDP.dir/all: X32lib/CMakeFiles/X32Lib.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\X32UDP.dir\build.make CMakeFiles/X32UDP.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\X32UDP.dir\build.make CMakeFiles/X32UDP.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=8,9 "Built target X32UDP"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=11,12 "Built target X32UDP"
 .PHONY : CMakeFiles/X32UDP.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/X32UDP.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" 9
+	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/X32UDP.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" 0
 .PHONY : CMakeFiles/X32UDP.dir/rule
@@ -151,12 +151,12 @@ CMakeFiles/X32UDP.dir/clean:
 X32lib/CMakeFiles/X32Lib.dir/all:
 	$(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/depend
 	$(MAKE) $(MAKESILENT) -f X32lib\CMakeFiles\X32Lib.dir\build.make X32lib/CMakeFiles/X32Lib.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=1,2,3,4,5,6,7 "Built target X32Lib"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir="C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" --progress-num=1,2,3,4,5,6,7,8,9,10 "Built target X32Lib"
 .PHONY : X32lib/CMakeFiles/X32Lib.dir/all
 
 # Build rule for subdir invocation for target.
 X32lib/CMakeFiles/X32Lib.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" 7
+	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" 10
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 X32lib/CMakeFiles/X32Lib.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "C:\Users\D.Anne\Documents\GitHub\X32-Behringer\out\build\MinGW X86\CMakeFiles" 0
 .PHONY : X32lib/CMakeFiles/X32Lib.dir/rule

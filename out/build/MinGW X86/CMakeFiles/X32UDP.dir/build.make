@@ -91,7 +91,7 @@ X32UDP_EXTERNAL_OBJECTS =
 
 X32UDP.exe: CMakeFiles/X32UDP.dir/X32UDP.c.obj
 X32UDP.exe: CMakeFiles/X32UDP.dir/build.make
-X32UDP.exe: X32lib/libX32Lib.a
+X32UDP.exe: X32lib/libX32Lib.dll.a
 X32UDP.exe: CMakeFiles/X32UDP.dir/linkLibs.rsp
 X32UDP.exe: CMakeFiles/X32UDP.dir/objects1.rsp
 X32UDP.exe: CMakeFiles/X32UDP.dir/link.txt

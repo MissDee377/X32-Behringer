@@ -19,6 +19,13 @@ CMakeFiles/X32UDP.dir/X32UDP.c.obj: \
  C:/msys64/ucrt64/include/sec_api/sys/timeb_s.h \
  C:/msys64/ucrt64/include/_timeval.h \
  C:/msys64/ucrt64/include/pthread_time.h \
+ C:/msys64/ucrt64/include/unistd.h C:/msys64/ucrt64/include/io.h \
+ C:/msys64/ucrt64/include/_mingw_off_t.h \
+ C:/msys64/ucrt64/include/process.h \
+ C:/msys64/ucrt64/include/corecrt_startup.h \
+ C:/msys64/ucrt64/include/sys/types.h C:/msys64/ucrt64/include/getopt.h \
+ C:/msys64/ucrt64/include/pthread_unistd.h \
+ C:\Users\D.Anne\Documents\GitHub\X32-Behringer\X32Lib/libX32.h \
  C:/msys64/ucrt64/include/winsock2.h \
  C:/msys64/ucrt64/include/_mingw_unicode.h \
  C:/msys64/ucrt64/include/windows.h C:/msys64/ucrt64/include/sdkddkver.h \
@@ -221,6 +228,5 @@ CMakeFiles/X32UDP.dir/X32UDP.c.obj: \
  C:/msys64/ucrt64/include/psdk_inc/_wsa_errnos.h \
  C:/msys64/ucrt64/include/qos.h C:/msys64/ucrt64/include/stdio.h \
  C:/msys64/ucrt64/include/corecrt_stdio_config.h \
- C:/msys64/ucrt64/include/_mingw_off_t.h \
  C:/msys64/ucrt64/include/swprintf.inl \
  C:/msys64/ucrt64/include/sec_api/stdio_s.h
