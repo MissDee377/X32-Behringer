@@ -8,6 +8,7 @@
 //      Author: Patrick-Gilles Maillot
 //
 // Changelog:
+// v 1.27.1 DABG added -p "port_str" for port nbr string
 // v 1.27: remove incorrect use of macro FD_ISSET(Xfd, &ufds) in receiving IO.
 // v 1.28: remove incorrect use of FD_ISSET() in buffer check.
 // v 1.29: Change to X32_cparse.c to accept strings with space chars.
@@ -153,8 +154,11 @@ do {							\
 //
 // Thread routine to read input line
 void *KeyboardInput() {
-	InputReady = getline(&pt_InputLine, &s_InputLine, stdin);
-	InputLine[--InputReady] = 0;
+	InputLine[0] = 0;
+	fgets(InputLine, LINEMAX, stdin);
+	InputReady = strlen(InputLine);
+	if (InputReady > 0)
+		InputLine[--InputReady] = 0;
 	return 0;
 }
 //
@@ -237,17 +241,20 @@ socklen_t			Xip_len = sizeof(Xip);	// length of addresses
 //
 // Initialize communication with X32 server at IP ip and PORT port
 // Set default values to match your X32 desk
-	strcpy (Xip_str, "");
+	strcpy (Xip_str, "192.168.1.62");
 	strcpy (Xport_str, "10023");
 //
 // Manage arguments
 	filein = 0;
 	do_keyboard = 1;
 	s_delay = 10;
-	while ((input_intch = getopt(argc, argv, "i:d:k:f:s:t:v:h")) != -1) {
+	while ((input_intch = getopt(argc, argv, "i:p:d:k:f:s:t:v:h")) != -1) {
 		switch ((char)input_intch) {
 		case 'i':
 			strcpy(Xip_str, optarg);
+			break;
+		case 'p':
+			strcpy(Xport_str, optarg);
 			break;
 		case 'd':
 			sscanf(optarg, "%d", &X32debug);
@@ -272,6 +279,7 @@ socklen_t			Xip_len = sizeof(Xip);	// length of addresses
 		default:
 		case 'h':
 			printf("usage: X32_command [-i X32 console ipv4 address]\n");
+			printf("                   [-p port#]\n");
 			printf("                   [-d 0/1, [0], debug option]\n");
 			printf("                   [-v 0/1  [1], verbose option]\n");
 			printf("                   [-k 0/1  [1], keyboard mode on]\n");
@@ -370,7 +378,7 @@ socklen_t			Xip_len = sizeof(Xip);	// length of addresses
 		printf("."); fflush(stdout);
 	}
 	if (keep_on < 5) {
-		printf("X32 replied at %s!\n", Xip_str);
+		printf("X32 replied at %s:%s! \n", Xip_str, Xport_str);
 	} else {
 		printf("Could not connect to X32!\n");
 		sleep(10);

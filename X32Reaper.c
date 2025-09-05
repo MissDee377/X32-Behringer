@@ -954,7 +954,7 @@ void X32ParseX32Message() {
 	int Xb_ls = 0;
 	int cnum, bus, dca, i;
 	int cnum1;
-	char tmp[32];
+	char tmp[64];
 //
 // What is the X32 message made of?
 // X32 format is:

@@ -21,15 +21,19 @@ MKDIR=mkdir -p
 BUILD=build
 
 SRCS := $(shell find . -name '*.c')
-OBJS := $(addsuffix .o,$(basename $(SRCS)))
-LIBS := m ws2_32
+#DAB OBJS := $(addsuffix .o,$(basename $(SRCS)))
+#DAB LIBS := m ws2_32
+LIBS := X32 m ws2_32
 DIRS := X32lib
+#DAB DIRS := ./X32lib
 
 CFLAGS=-O0 -g3 -Wall $(addprefix -I,$(DIRS))
 LDFLAGS=$(addprefix -L,$(DIRS)) $(addprefix -l,$(LIBS))
-TARGETS=X32lib X32Reaper X32_Command X32Wav_Xlive X32Xlive_Wav X32
+TARGETS=X32lib X32Reaper X32_Command
 MORE_TARGETS=GetSceneName X32DeskRestore X32DeskSave X32GEQ2cpy X32GetScene \
-X32Replay X32SetScene X32Tap X32USB XAirGetScene XAirSetScene XAir_Command
+X32Replay X32SetScene X32Tap X32USB
+ 
+#DAB Need work for MSYS gcc: X32Wav_Xlive X32Xlive_Wav XAirGetScene XAirSetScene XAir_Command X32
 
 
 all: 	dirs $(TARGETS)

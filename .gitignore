@@ -1,3 +1,7 @@
 
 /backup
 /out/build
+*.a
+/build
+/out/build/MinGW X86
+*.o
